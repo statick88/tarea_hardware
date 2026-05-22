@@ -1,0 +1,16 @@
+# OpenWRT downloads
+*.tar.zst
+openwrt-imagebuilder-*/
+openwrt-toolchain-*/
+
+# Build output
+*.bin
+
+# Verification temp
+verify_tmp.*
+
+# Docker
+.Dockerfile.d
+
+# macOS
+.DS_Store
