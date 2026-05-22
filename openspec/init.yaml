@@ -1,0 +1,12 @@
+project: tarea_hardware
+stack:
+  core: C, Shell (Bash)
+  infrastructure: Docker (colima, aarch64 host, amd64 container), QEMU binfmt
+  openwrt: 24.10.5
+testing:
+  strict_tdd: false
+  test_command: null
+conventions:
+  artifacts: openspec
+  delivery_strategy: auto-forecast
+initialized_at: 2026-05-22T10:59:00Z

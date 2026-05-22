@@ -1,0 +1,14 @@
+{
+  "change_name": "tarea-hardware-build",
+  "platform": "VoCore2 (MT7628AN, MIPS 24KEc)",
+  "openwrt_version": "24.10.5",
+  "deliverable": {
+    "filename": "openwrt-24.10.5-ramips-mt76x8-vocore_vocore2-ejercicio.bin",
+    "size_bytes": 7471915,
+    "sha256": "a281ca67073d4ac43592ded33a6363807f090ad5176009f5a586a53179999bac"
+  },
+  "checksum_file": "openwrt-24.10.5-ramips-mt76x8-vocore_vocore2-ejercicio.bin.sha256",
+  "status": "archived",
+  "score": "10/10",
+  "timestamp": "2026-05-22T16:55:00Z"
+}
