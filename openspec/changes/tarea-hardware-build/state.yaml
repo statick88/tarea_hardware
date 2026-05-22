@@ -1,0 +1,13 @@
+change_name: tarea-hardware-build
+artifact_store: openspec
+delivery_strategy: auto-forecast
+chain_strategy: size-exception
+current_phase: archive
+dag:
+  proposal: completed
+  specs: completed
+  design: completed
+  tasks: completed
+  apply: completed
+  verify: completed
+  archive: completed
